@@ -1,2 +1,26 @@
 # BP_LevelTransition
 Used to transition the player between levels. Can be used as an entrance, exit or both. 
+
+* **Direction**
+
+   Determines if the LevelTransition can be used as an entrance, an exit or both to a secondary level.
+
+* **Transition**
+
+   When set to the "Entrance" Direction, On Player entering the LevelTransition it will play a loading animation depending on what is selected.
+
+* **Target Level**
+
+   When set to the "Entrance" Direction, Sends the Player to a level with the inputted name.
+
+* **Target Exit**
+
+   When set to the "Entrance" Direction, It will set the Players location to the Exit with the inputted "Exit ID".
+
+* **Exit ID**
+
+   When set to the "Exit" Direction, Determines the ID required to be inputted in an entrances "Target Exit".
+
+### When I try to change a variable, it resets!
+
+Some variables are not compatible with certain Directions and will be reset unless on a compatible Direction. This includes "Exit ID" not being compatible with the "Entrance" Direction, "Target Level" not being compatible with the "Exit" Direction and "Target Exit" also not being compatible with the "Exit" Direction.
