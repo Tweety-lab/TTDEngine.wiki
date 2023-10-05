@@ -3,7 +3,7 @@ The main TTDEngine character Blueprint. Controls movement, camera controls, anim
 
 * **Advanced Movement**
 
-   If set to true, Player will be able to move 8 directions instead of the normal 4.
+   If set to true, Player will be able to move 8 directions instead of the normal 4. This variable is found inside BP_TopDownChar in Content->Character.
 
 # BP_LevelTransition
 Used to transition the player between levels. Can be used as an entrance, exit or both. 
@@ -34,6 +34,6 @@ Some variables are not compatible with certain Directions and will be reset unle
 
 ### When the Player enters the LevelTransition it fades in, but not out!
 
-For Transitions to work between Level change, your level needs to derive from the "TTD_Level" Level template located in Core->Templates->TTDLevel, The template can just be duplicated and moved to the desired location. If for whatever reason you can not derive from TTD_Level you can add the following to your Level Blueprint.
+For Transitions to work between Level change, your level needs to derive from the "TTD_Level" Level template located in Content->Core->Templates->TTDLevel, The template can just be duplicated and moved to the desired location. If for whatever reason you can not derive from TTD_Level you can add the following to your Level Blueprint.
 
 ![Unreal Level Blueprint](https://github.com/Tweety-lab/TTDEngine/blob/main/wiki/media/UnrealGitSmall.png?raw=true)
