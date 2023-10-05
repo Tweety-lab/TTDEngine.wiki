@@ -1,3 +1,10 @@
+# BP_TopDownChar
+The main TTDEngine character Blueprint. Controls movement, camera controls, animation, etc.
+
+* **Advanced Movement**
+
+   If set to true, Player will be able to move 8 directions instead of the normal 4.
+
 # BP_LevelTransition
 Used to transition the player between levels. Can be used as an entrance, exit or both. 
 
