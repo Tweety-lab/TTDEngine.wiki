@@ -27,4 +27,4 @@ Some variables are not compatible with certain Directions and will be reset unle
 
 ### When the Player enters the LevelTransition it fades in, but not out!
 
-For Transitions to work between Level change, your level needs to derive from the "TTD Level" Level template.
+For Transitions to work between Level change, your level needs to derive from the "TTD_Level" Level template. If for whatever reason you can not derive from TTD_Level you can add the following to your Level Blueprint.
