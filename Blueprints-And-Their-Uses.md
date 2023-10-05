@@ -24,3 +24,7 @@ Used to transition the player between levels. Can be used as an entrance, exit o
 ### When I try to change a variable, it resets!
 
 Some variables are not compatible with certain Directions and will be reset unless on a compatible Direction. This includes "Exit ID" not being compatible with the "Entrance" Direction, "Target Level" not being compatible with the "Exit" Direction and "Target Exit" also not being compatible with the "Exit" Direction.
+
+### When the Player enters the LevelTransition it fades in, but not out!
+
+For Transitions to work between Level change, your level needs to derive from the "TTD Level" Level template.
