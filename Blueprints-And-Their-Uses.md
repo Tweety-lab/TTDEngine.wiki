@@ -45,3 +45,7 @@ Handles an objects interactions. As of writing only supports displaying Text whe
 * **Interact Text**
 
    The text that gets displayed when the Player interacts with the Actor.
+
+* **Collision**
+
+   Determines how the interactable handles Player collision.
